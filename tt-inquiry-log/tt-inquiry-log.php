@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       TRIUNITECH お問い合わせ管理（デモ）
  * Plugin URI:        https://www.triunitech.com/ja/
- * Description:       お問い合わせフォーム（ショートコード）、データベース保存、管理画面での対応状況管理、CSV出力、メール通知を行うデモプラグインです。TRIUNITECH 自社制作のデモであり、受託案件ではありません。
+ * Description:       お問い合わせフォーム（ショートコード）、データベース保存、管理画面での対応状況管理、CSV出力、メール通知を行うデモプラグインです。TRIUNITECH 自社制作のデモです。
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
